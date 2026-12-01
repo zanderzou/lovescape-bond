@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const out = path.join(root, "dist", "client");
-const referral = "https://lustseed.com/";
+const referral = "https://lustseed.com/?utm_source=lovescape.bond";
 const failures = [];
 const htmlFiles = [];
 
