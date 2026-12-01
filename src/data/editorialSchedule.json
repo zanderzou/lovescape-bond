@@ -314,6 +314,31 @@
           "https://lovescape.com/blog/the-same-face-every-time-how-lovescape-keeps-your-character-consistent/"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "lovescape-character-preference-with-an-exception",
+      "title": "Lovescape Characters: Write a Preference That Allows an Exception",
+      "readerQuestion": "Lovescape Characters: Write a Preference That Allows an Exception",
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "notBefore": "2027-01-05T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "0858bfaa2ca94577fddedbe64233a37e63211d29db031eb040633c723f411d8c",
+      "wordCount": 205,
+      "editorialIntent": "Replace an absolute character rule with a preference, a reason and an exception that can change the next reply.",
+      "sources": [
+        [
+          "help.lovescape.com — 26017175182097 What Is an AI Character on Lovescape",
+          "https://help.lovescape.com/hc/en-us/articles/26017175182097-What-Is-an-AI-Character-on-Lovescape"
+        ],
+        [
+          "owl.purdue.edu — sentence_clarity.html",
+          "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

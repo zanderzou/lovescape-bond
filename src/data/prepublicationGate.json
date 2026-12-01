@@ -597,6 +597,58 @@
       ],
       "observations": [],
       "certificateDigest": "c86f56872ac33528bed51963c3ce8705d54905dd874f4c544a6fd09ee19bbeaf"
+    },
+    "lovescape-character-preference-with-an-exception": {
+      "schemaVersion": 1,
+      "domain": "lovescape.bond",
+      "slug": "lovescape-character-preference-with-an-exception",
+      "order": 13,
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "activationAt": "2027-01-05T09:00:00.000Z",
+      "contentSha256": "0858bfaa2ca94577fddedbe64233a37e63211d29db031eb040633c723f411d8c",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:46:06.714Z",
+      "factsCheckedAt": "2026-12-01T09:46:06.714Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "help.lovescape.com — 26017175182097 What Is an AI Character on Lovescape",
+          "url": "https://help.lovescape.com/hc/en-us/articles/26017175182097-What-Is-an-AI-Character-on-Lovescape",
+          "checkedAt": "2026-12-01T08:55:10.386Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/lovescape-character-preference-with-an-exception.json",
+              "sha256": "b6a6d11f5fe34429a29f84b86d984e94d3f43b62de962a71f31771b0db1af0e1"
+            }
+          ]
+        },
+        {
+          "name": "owl.purdue.edu — sentence_clarity.html",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+          "checkedAt": "2026-12-01T08:55:10.386Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/lovescape-character-preference-with-an-exception.json",
+              "sha256": "b6a6d11f5fe34429a29f84b86d984e94d3f43b62de962a71f31771b0db1af0e1"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "888347dd8a766b57844136805e346c58599138f006cad38b28a546dde0b98003"
     }
   }
 }

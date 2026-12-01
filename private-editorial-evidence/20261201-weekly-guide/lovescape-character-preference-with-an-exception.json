@@ -1,0 +1,54 @@
+{
+  "domain": "lovescape.bond",
+  "slug": "lovescape-character-preference-with-an-exception",
+  "order": 13,
+  "releaseAt": "2027-01-05T09:00:00.000Z",
+  "reviewedAt": "2026-12-01T09:46:06.714Z",
+  "contentSha256": "0858bfaa2ca94577fddedbe64233a37e63211d29db031eb040633c723f411d8c",
+  "readerTask": "Replace an absolute character rule with a preference, a reason and an exception that can change the next reply.",
+  "sources": [
+    {
+      "url": "https://help.lovescape.com/hc/en-us/articles/26017175182097-What-Is-an-AI-Character-on-Lovescape",
+      "note": "Lovescape describes creating an AI character with appearance, personality and a backstory.",
+      "checkedAt": "2026-12-01T08:55:10.386Z",
+      "name": "help.lovescape.com — 26017175182097 What Is an AI Character on Lovescape"
+    },
+    {
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "note": "Purdue OWL covers sentence clarity, organizing information, and references. Examples are original.",
+      "checkedAt": "2026-12-01T08:55:10.386Z",
+      "name": "owl.purdue.edu — sentence_clarity.html"
+    }
+  ],
+  "articleReview": {
+    "domain": "lovescape.bond",
+    "slug": "lovescape-character-preference-with-an-exception",
+    "guideSha256": "2637f9fab093fee6842b27557187bc9b2046f2198f2f54f49e88ec302b1f8315",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "A bookbinder's exception depends on the workshop task and distinguishes fictional preferences from important personal boundaries.",
+    "checkedAt": "2026-12-01T09:08:45.844Z",
+    "sourceUrls": [
+      "https://help.lovescape.com/hc/en-us/articles/26017175182097-What-Is-an-AI-Character-on-Lovescape",
+      "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+    ],
+    "nearbyTopicsReviewed": [
+      "lovescape-favorite-character-public-profile-share",
+      "lovescape-clear-chat-delete-character-different-loss",
+      "lovescape-compare-two-dialogue-drafts-with-the-same-character"
+    ]
+  },
+  "illustration": {
+    "alt": "A bookbinder works at a quiet desk, then steps outside to bring a box of books in from the rain.",
+    "sha256": "f882d8516ba7cabdb87ac72469bb4e4eefbf1495b7c00e513626c6f2b3b6a525",
+    "path": "public/assets/editorial-lovescape-character-preference-with-an-exception.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-27b14d91-42c4-4b66-b514-3bac809d468d.png",
+    "checkedAt": "2026-12-01T09:27:52.208388+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}
