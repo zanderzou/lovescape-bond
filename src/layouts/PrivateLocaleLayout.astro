@@ -10,7 +10,7 @@ const ui = privateLocaleUi[locale];
 const canonical = new URL(Astro.url.pathname, site.url).toString();
 const image = `${site.url}/assets/lovescape-user-evening-editorial.jpg`;
 const info = [["about", ui.about], ["contact", ui.contact], ["editorial-policy", ui.editorial], ["privacy", ui.privacy], ["terms", ui.terms]];
-const promotion = "https://lustseed.com/?utm_source=lovescape.bond";
+const promotion = "https://play-peach.com/?ref=peach-lupj";
 const localePath = Astro.url.pathname.replace(/^\/[^/]+/, "");
 ---
 <!doctype html><html lang={ui.lang} dir={ui.dir}><head>
@@ -33,7 +33,7 @@ const localePath = Astro.url.pathname.replace(/^\/[^/]+/, "");
     <div><a class="ja-brand" href={`/${locale}/`}>Lovescape</a><p>{ui.independent}</p></div>
     <div><h2>{ui.blog}</h2><a href={`/${locale}/blog/`}>{ui.more}</a></div>
     <div><h2>{ui.about}</h2>{info.map(([key, label]) => <a href={`/${locale}/${key}/`}>{label}</a>)}</div>
-    <div><a href="https://lustseed.com/?utm_source=lovescape.bond" rel="noopener noreferrer" target="_blank">{ui.official} ↗</a><a href={promotion} rel="nofollow noopener noreferrer" target="_blank">{ui.promotion} ↗</a><p>{ui.sponsor}</p></div>
+    <div><a href="https://play-peach.com/?ref=peach-lupj" rel="noopener noreferrer" target="_blank">{ui.official} ↗</a><a href={promotion} rel="nofollow noopener noreferrer" target="_blank">{ui.promotion} ↗</a><p>{ui.sponsor}</p></div>
   </div><div class="ja-footer-bottom"><span>© Lovescape</span><span>{ui.adults}</span><details><summary>{ui.language}</summary><a href={localePath || "/"}>English</a><a href={`/ja${localePath}`}>日本語</a>{privateDraftLocales.map(slug => <a href={`/${slug}${localePath}`}>{privateLocaleUi[slug].name}</a>)}</details></div></footer>
   <PrivateLocaleAnalytics locale={locale}/>
 </body></html>
