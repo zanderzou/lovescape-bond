@@ -1,0 +1,39 @@
+{
+  "domain": "lovescape.bond",
+  "slug": "lovescape-write-a-recurring-character-gesture",
+  "reviewedAt": "2026-12-12T03:18:32.176Z",
+  "releaseAt": "2027-01-12T09:00:00.000Z",
+  "contentSha256": "ea7a26e82ade4e21e2e54a8087904a2c3b441c91a8fa27b8c21587835d7ab730",
+  "bodyWords": 1047,
+  "sources": [
+    {
+      "name": "How do I create a good prompt for an AI model?",
+      "url": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Supports defining a clear task and giving just enough context for role behavior."
+    },
+    {
+      "name": "Prompt engineering",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Supports short representative examples for style and response direction. The gestures are original fiction."
+    }
+  ],
+  "editorialReview": {
+    "intent": 5,
+    "facts": 4,
+    "originality": 5,
+    "image": 4,
+    "readability": 4,
+    "delivery": 4,
+    "notes": "Uses a specific gesture trigger, a quiet repeat, and a changed action after a decision. Original simple illustration. No Lovescape tested performance claimed."
+  },
+  "readerTask": "How do I use one recognizable physical gesture in AI companion roleplay without making every reply repeat the same action?",
+  "illustration": {
+    "path": "public/assets/editorial-lovescape-write-a-recurring-character-gesture.webp",
+    "sha256": "9c61d94de8f364e39412995d7a006f1a31f9b75a402f2f6373ff0982452b6750",
+    "alt": "A fictional character's ribbon stays between book pages while thinking, then rests on the desk after a decision",
+    "originalSha256": "ec980153ed98486d74fffedaa909cf52afeb615e742456f718560f2706b5287c"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

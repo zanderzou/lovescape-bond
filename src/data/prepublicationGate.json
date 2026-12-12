@@ -649,6 +649,60 @@
       ],
       "observations": [],
       "certificateDigest": "888347dd8a766b57844136805e346c58599138f006cad38b28a546dde0b98003"
+    },
+    "lovescape-write-a-recurring-character-gesture": {
+      "schemaVersion": 1,
+      "domain": "lovescape.bond",
+      "slug": "lovescape-write-a-recurring-character-gesture",
+      "order": 14,
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "activationAt": "2027-01-12T09:00:00.000Z",
+      "contentSha256": "ea7a26e82ade4e21e2e54a8087904a2c3b441c91a8fa27b8c21587835d7ab730",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:18:32.176Z",
+      "factsCheckedAt": "2026-12-12T03:18:32.176Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "How do I create a good prompt for an AI model?",
+          "url": "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Supports defining a clear task and giving just enough context for role behavior.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/lovescape-write-a-recurring-character-gesture.json",
+              "sha256": "b12743ccacf085d5979c0a4a6332725a197517c9d6897470cbcd6c547e177a14"
+            }
+          ]
+        },
+        {
+          "name": "Prompt engineering",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Supports short representative examples for style and response direction. The gestures are original fiction.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/lovescape-write-a-recurring-character-gesture.json",
+              "sha256": "b12743ccacf085d5979c0a4a6332725a197517c9d6897470cbcd6c547e177a14"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "999ab5a362514919c3e5a311779d40ea11082f40786a495af11a3acc7a7b6b96"
     }
   }
 }

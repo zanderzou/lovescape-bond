@@ -339,6 +339,31 @@
           "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "lovescape-write-a-recurring-character-gesture",
+      "title": "Write a Recurring Gesture for an AI Companion Character",
+      "readerQuestion": "How do I use one recognizable physical gesture in AI companion roleplay without making every reply repeat the same action?",
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "notBefore": "2027-01-12T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "ea7a26e82ade4e21e2e54a8087904a2c3b441c91a8fa27b8c21587835d7ab730",
+      "wordCount": 1047,
+      "editorialIntent": "Give a fictional character one physical habit connected to a specific moment. Use it consistently enough to read, and change it only when the scene gives a reason.",
+      "sources": [
+        [
+          "How do I create a good prompt for an AI model?",
+          "https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model"
+        ],
+        [
+          "Prompt engineering",
+          "https://developers.openai.com/api/docs/guides/prompt-engineering"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
