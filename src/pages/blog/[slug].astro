@@ -20,7 +20,7 @@ const { Content } = await render(post);
 const related = posts.filter((item) => item.id !== post.id).slice(0, 2);
 const path = `/blog/${post.id}/`;
 const published = post.data.publishDate.toISOString();
-const modified = post.data.updatedDate.toISOString();
+const modified = (post.data.updatedDate > post.data.publishDate ? post.data.updatedDate : post.data.publishDate).toISOString();
 const jsonLd = { "@context": "https://schema.org", "@graph": [
   { "@type": "Article", headline: post.data.title, description: post.data.description,
     datePublished: published, dateModified: modified, mainEntityOfPage: `${site.url}${path}`,
@@ -49,7 +49,7 @@ const UtilityContent=isUtility?(await renderUtilityPost(utilityPost)).Content:nu
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Journal</a><span>/</span><span>{post.data.category}</span></nav>
       <a class="back-link" href="/blog/">← All Lovescape comparisons</a>
       <div class="post-meta"><span>{post.data.category}</span></div>
-      <h1>{post.data.title}</h1><p>{post.data.description}</p>
+      <time datetime={post.data.publishDate.toISOString().slice(0,10)}>{post.data.publishDate.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})}</time><h1>{post.data.title}</h1><p>{post.data.description}</p>
       <div class="byline"><span class="brand-icon">LS</span><div><strong>{site.author}</strong><small>Independent analysis · Primary sources below</small></div></div>
     </header>
     <div class="article-layout">
