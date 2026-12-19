@@ -703,6 +703,60 @@
       ],
       "observations": [],
       "certificateDigest": "999ab5a362514919c3e5a311779d40ea11082f40786a495af11a3acc7a7b6b96"
+    },
+    "ai-companion-collecting-hobby": {
+      "schemaVersion": 1,
+      "domain": "lovescape.bond",
+      "slug": "ai-companion-collecting-hobby",
+      "order": 15,
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "activationAt": "2027-01-19T09:00:00.000Z",
+      "contentSha256": "3ecb04938c0711a4331ce92ee7d56c6988040192b9b6209d0965250e4cf02f32",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:53:19.845Z",
+      "factsCheckedAt": "2026-12-19T15:53:19.845Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Character Design | docs.ST.app",
+          "url": "https://docs.sillytavern.app/usage/core-concepts/characterdesign/",
+          "checkedAt": "2026-12-19T15:15:24.370Z",
+          "supports": "Character description, scenario and example lines.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/ai-companion-collecting-hobby.json",
+              "sha256": "93c8e22ce1e6a88fdf64532693769f194fe396a41e15ef95a04814ebe20a3789"
+            }
+          ]
+        },
+        {
+          "name": "How to Outline - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+          "checkedAt": "2026-12-19T15:14:52.890Z",
+          "supports": "Tracking character traits and grouping related details.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/ai-companion-collecting-hobby.json",
+              "sha256": "93c8e22ce1e6a88fdf64532693769f194fe396a41e15ef95a04814ebe20a3789"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "1be9fc93ac1ca08cec1ba11c46a12779a914f8aa0f6954109b537c817b66ef59"
     }
   }
 }

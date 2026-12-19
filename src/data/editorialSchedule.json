@@ -364,6 +364,31 @@
           "https://developers.openai.com/api/docs/guides/prompt-engineering"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "ai-companion-collecting-hobby",
+      "title": "Build an AI Companion’s Collecting Hobby Around a Missing Piece",
+      "readerQuestion": "How can I make a companion’s hobby useful in chat without making it the subject of every reply?",
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "notBefore": "2027-01-19T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "3ecb04938c0711a4331ce92ee7d56c6988040192b9b6209d0965250e4cf02f32",
+      "wordCount": 1077,
+      "editorialIntent": "Give a fictional collector a rule for what belongs, a surprising refusal and a gap on the shelf that can lead to a conversation.",
+      "sources": [
+        [
+          "Character Design | docs.ST.app",
+          "https://docs.sillytavern.app/usage/core-concepts/characterdesign/"
+        ],
+        [
+          "How to Outline - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

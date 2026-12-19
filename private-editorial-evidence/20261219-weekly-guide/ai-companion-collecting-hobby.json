@@ -1,0 +1,35 @@
+{
+  "domain": "lovescape.bond",
+  "slug": "ai-companion-collecting-hobby",
+  "reviewedAt": "2026-12-19T15:53:19.845Z",
+  "releaseAt": "2027-01-19T09:00:00.000Z",
+  "contentSha256": "3ecb04938c0711a4331ce92ee7d56c6988040192b9b6209d0965250e4cf02f32",
+  "bodyWords": 1077,
+  "sources": [
+    {
+      "name": "Character Design | docs.ST.app",
+      "url": "https://docs.sillytavern.app/usage/core-concepts/characterdesign/",
+      "checkedAt": "2026-12-19T15:15:24.370Z",
+      "supports": "Character description, scenario and example lines."
+    },
+    {
+      "name": "How to Outline - Purdue OWL® - Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+      "checkedAt": "2026-12-19T15:14:52.890Z",
+      "supports": "Tracking character traits and grouping related details."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Original spoon collection exercise checks a selection rule and a plausible exception. No collecting expertise or product capability assumed.",
+    "wordCount": 1077
+  },
+  "readerTask": "How can I make a companion’s hobby useful in chat without making it the subject of every reply?",
+  "illustration": {
+    "path": "public/assets/editorial-ai-companion-collecting-hobby.webp",
+    "sha256": "bbbdb9a4cde6caf191aa01f8a13d22e2f8b7a4cb46f111bac7c8fbd8eaca57af",
+    "alt": "Elin collects a spoon only when it can stand for a meal she wants to remember.",
+    "originalSha256": "8b53df9bc945bff18a108435155a99877fd8922a4727f2b2198b3c89c0f93658"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
